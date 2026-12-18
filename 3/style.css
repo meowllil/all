@@ -1,0 +1,10 @@
+.wrapper{
+    display: flex;
+    gap: 40px;
+    padding: 20px;
+}
+.user{
+    border: 1px solid black;
+    background-color: rgb(219, 170, 170);
+    padding: 5px
+}

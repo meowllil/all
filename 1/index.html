@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div class="wrapper">
+        <div class="header">
+            <div class = "img"><img src="images/111.jpg" alt="Image"></div>
+            <div class ="fio">
+                <p class="header__name">Иллирика Сваровски</p>
+                <p class="header_role">Жрица-прорицательница в храме Аполлона</p>
+            </div>
+            <div class="contacts">
+                <p class="contacts_title">Контакты для связи: </p>
+                <p><a class="contacts_text" href="tel:838-995">838-995</a></p> <!--href - адрес, куда должна вести ссылка-->
+                <p><a class="contacts_text" href="mailto:email@yandex.ru">meecheckk@yandex.ru</a></p>
+            </div>
+        </div>
+        <hr class = "divider"> <!--hr - горизонтальная линия, которая визуально разделяет части страницы-->
+        <div class="about">
+            <p><strong>Interesting fact:</strong> то, что «Иллиада» является вашим главным интересом, так же странно, как и то, что Александр Македонский был в том же фандоме.</a></p>
+        </div>
+        <div class="info">
+            <div class="info_col">
+                <h2 class="info_title">Хобби</h2> <!--h2 - заголовок второго уровня-->
+                <ul class="info_list"> <!--ul - ненумерованный список-->
+                    <li>Битбокс</li>
+                    <li>Хайпить</li>
+                    <li>Кушать чикенбургеры</li>
+                    <li>Тратить деньги</li>
+                </ul>
+            </div>
+            <div class="info_col">
+                <h2 class="info_title">Социальные сети</h2>
+                <ol class="info_list"> <!--ol — нумерованный список-->
+                    <li><a href="https://t.me/meowwllil" target="_blank">Telegram</a></li>
+                    <li><a href="https://www.instagram.com/meecheckk/" target="_blank">Instagram</a></li>
+                    <li><a href="https://github.com/meowllil" target="_blank">Github</a></li>
+                </ol>
+            </div>
+        </div>
+                <div class="tech-section">
+            <div class="section-title">Интересующие направления</div>
+
+            <div class="tech">
+                <div class="tech_item">
+                    <img src="images/logo1.jpg" alt="ICQ">
+                    <span>ICQ</span>
+                </div>
+                <div class="tech_item">
+                    <img src="images/logo2.jpg" alt="ВКонтакте">
+                    <span>ВКонтакте</span>
+                </div>
+                <div class="tech_item">
+                    <img src="images/logo3.jpg" alt="Instagram">
+                    <span>Instagram</span>
+                </div>
+                <div class="tech_item">
+                    <img src="images/logo4.jpg" alt="Zaycev.net">
+                    <span>Zaycev.net</span>
+                </div>
+                <div class="tech_item">
+                    <img src="images/logo5.jpg" alt="Spotify">
+                    <span>Spotify</span>
+                </div>
+            </div>
+        </div>
+                <div class="feedback-section">
+            <div class="section-title">Форма обратной связи</div>
+
+            <form class="feedback-form" action="#" method="post">
+                <div class="form_row">
+                    <input type="text" placeholder="Ваше имя" class="form_input" required> <!--input - поле для ввода информации, placeholder - подсказка внутри поля, required	- обязательное заполнение-->
+                    <input type="tel" placeholder="Телефон" class="form_input"> 
+                </div>
+
+                <div class="form_row">
+                    <textarea placeholder="Ваш вопрос" class="form_textarea" rows="4"></textarea> <!--textarea - большое многострочное поле для текста-->
+                </div>
+
+                <div class="form_actions">
+                    <button type="submit" class="submit_btn">Отправить</button> <!--type="submit" - при нажатии кнопка отправляет форму-->
+                </div>
+            </form>
+        </div>
+    </div>
+</body> 
+
+</html>
